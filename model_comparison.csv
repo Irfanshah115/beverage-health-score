@@ -1,0 +1,6 @@
+Model,Test_Accuracy,CV_Accuracy
+Logistic Regression,0.985,0.9832
+SVM,0.988,0.9872
+KNN,0.979,0.9818
+Decision Tree,0.951,0.9482
+Random Forest,0.987,0.9872
